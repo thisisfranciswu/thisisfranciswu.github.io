@@ -1,3 +1,10 @@
+- name: Send the firefighters to the fires
+  abstract: Enterprise software keeps forgetting a century of good advice about what deserves our attention.
+  date: Nov 2026
+  url: https://uxdesign.cc/send-the-firefighters-to-the-fires-6cd7b1893ae7
+  image_url: images/writings/firefighters.jpg
+  image_alt: House fire in New Zealand neighborhood.
+
 - name: A systematic approach to generating enterprise UI color palettes
   abstract: How can you craft color palettes that balance accessibility, brand identity, and scale?
   date: Dec 2024
